@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Silly story generator</title>
+    <link rel="stylesheet" href="https://mdn.github.io/shared-assets/images/examples/learn/story-generator/style.css">
+  </head>
+
+  <body>
+    <div>
+      <label for="custom-name">Enter custom name:</label>
+      <input id="custom-name" type="text" placeholder="" />
+    </div>
+
+    <fieldset>
+      <legend>Choose locale:</legend>
+      <label for="us">US</label>
+      <input id="us" type="radio" name="uk-us" value="us" checked />
+      <label for="uk">UK</label>
+      <input id="uk" type="radio" name="uk-us" value="uk" />
+    </fieldset>
+
+    <div>
+      <button class="generate">Generate random story</button>
+    </div>
+
+    <p class="story"></p>
+
+    <script src="main.js"></script>
+  </body>
+</html>
